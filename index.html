@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>El Diario Mundial</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js"></script>
+</head>
+
+<body>
+
+    <header>
+        <img src="imagenes/Globo azul con órbita roja.png" alt="Logotipo de El Diario Mundial con un globo azul rodeado por una órbita roja">
+
+        <h1>El Diario Mundial</h1>
+
+        <p>la información no tiene fronteras.</p>
+
+        <input type="search" id="Buscador" placeholder="Buscar noticias..." aria-label="Buscar noticias">
+
+        <button type="button" onclick="buscarNoticias()">Buscar</button>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#mundo">Mundo</a></li>
+                <li><a href="#politica">Política</a></li>
+                <li><a href="#economia">Economía</a></li>
+                <li><a href="#tecnologia">Tecnología</a></li>
+                <li><a href="#ciencia">Ciencia</a></li>
+                <li><a href="#medioambiente">Medio Ambiente</a></li>
+            </ul>
+        </nav>
+
+    </header>
+    
+    <div class="ultima-hora">
+        <strong>Última hora:</strong> 
+        La ONU reunirá a líderes mundiales para abordar la crisis del agua.
+    </div>
+
+    <main id="inicio">
+
+        <h2>Noticias del día</h2>
+
+        <div class="contenedor-noticias">
+
+            <section id="mundo">
+
+                <article class="noticias">
+
+                    <h3>Mundo</h3>
+
+                    <figure>
+                        <img src="imagenes/crisis del agua.png.webp" alt="Una imagen que representa la crisis del agua">
+                        <figcaption>Crisis del agua</figcaption>
+                    </figure>
+
+                    <h2>La ONU reunirá lideres mundiales para abordar la crisis del agua</h2>
+
+                    <p>Publicado el 6 de diciembre de 2026</p>
+
+                    <p>Los representantes de diferentes países se reunirán en Abu Dabi para buscar una solución sobre la crisis del agua.</p>
+
+                    <button type="button" onclick="leerMundo()">Leer más</button>
+
+                    <p id="noticiaMundo" hidden>
+                    La conferencia se llevara a cabo el 8 y el 10 de diciembre y contara con la participación de varios gobiernos, expertos y organizaciones internacionales. uno de los principales objetivos de esta conferencia sería mejorar la crisis del agua y el saneamiento en las personas más necesitadas. 
+                    <br><br>
+
+                   <strong>Fuente:</strong> <a href="https://sdgs.un.org/conferences/water2026/about"  target="_blank">Naciones Unidas</a>
+                    </p>
+
+                </article>
+
+            </section>
+
+            <section id="politica">
+
+                <article class="noticias">
+
+                    <h3>Política</h3>
+
+                    <figure>
+                        <img src="imagenes/noticia política.jpg" alt="Foto sobre las negociaciones de España para formar un nuevo gobierno">
+                        <figcaption>Negociación para formar un nuevo gobierno</figcaption>
+                    </figure>
+
+                    <h2>España inicia negociaciones para formar un nuevo gobierno</h2>
+
+                    <p>Publicado el 5 de diciembre de 2026</p>
+
+                    <p>Alberto Núñez Feijóo, líder del partido Popular, busca un acuerdo con Vox para formar un nuevo gobierno.</p>
+
+                    <button type="button" onclick="leerPolitica()">Leer más</button>
+
+                    <p id="noticiaPolitica" hidden>
+                        Feijóo ha expresado su interés en llegar un acuerdo político antes de navidad. Se considera que su nombramiento como presidente podría ser oficial el Día de Reyes.
+                        <br><br>
+                     <strong>Fuente:</strong> <a href="https://efe.com/espana/2026-12-06/feijoo-defiende-coalicion-bien-fundada-ve-dificil-investidura-antes-reyes/" target="_blank">Agencia EFE</a>
+                    </p>
+
+                </article>
+            </section>
+
+            <section id="economia">
+
+                <article class="noticias">
+
+                    <h3>Economía</h3>
+
+                    <figure>
+                        <img src="imagenes/Crecimiento-global.webp" alt="Una foto que representa la economía mundial">
+                        <figcaption>Posible crecimiento económico</figcaption>
+                    </figure>
+
+                    <h2>La economía mundial podría crecer un 3.3 % en 2027</h2>
+
+                    <p>Publicado el 4 de diciembre de 2026</p>
+
+                    <p>La OCDE ha publicado sus nuevas proyecciones económicas, y se estima que va haber un crecimiento mundial del 3.2 % para el año 2026 y para el año 2027 habrá un crecimiento del 3.3 %.</p>
+
+                    <button type="button" onclick="leerEconomia()">Leer más</button>
+
+                    <p id="noticiaEconomia" hidden>
+                        Muchas de las inversiones en la inteligencia artificial han aportado al crecimiento económico. Aun así, La energía y la inflación siguen en aumento y es un gran desafío para distintos países.
+                        <br>
+                        <br>
+                     <strong>Fuente:</strong> <a href="https://www.oecd.org/en/about/news/speech-statements/2026/12/launch-of-the-oecd-economic-outlook-remarks-by-oecd-secretary-general-mathias-cormann.html" target="_blank">OCDE</a>
+                    </p>
+
+                </article>
+            </section>
+
+            <section id="tecnologia">
+
+                <article class="noticias">
+
+                    <h3>Tecnología</h3>
+
+                    <figure>
+                        <img src="imagenes/Robot humanoide.webp" alt="Robot humanoide en un supermercado">
+                        <figcaption>Pruebas de robots humanoides en supermercados</figcaption>
+                    </figure>
+
+                    <h2>Supermercados prueban robots humanoides</h2>
+
+                    <p>Publicado el 6 de diciembre de 2026</p>
+
+                    <p>En polonia la cadena de supermecados Auchan realizaron unas pruebas con robot humanoides. Su objetivo principal es utilizar la IA para detectar productos agotados y mejorar el control del inventario.</p>
+
+                    <button type="button" onclick="leerTecnologia()">Leer más</button>
+
+                    <p id="noticiaTecnologia" hidden>
+                        Mediante las pruebas, los robots caminaban por los pasillos, capturaban imagenes de los producto. 
+                        Los investigadores estarán analizando los resultados de las pruebas para determinar si esta tecnología puede facilitar las tareas de los empleados.
+                        Por el momento, los robots se encuentran en una fase de pruebas y están bajo supervisión.
+                        <br><br>
+                       <strong>Fuente:</strong> <a href="https://as.com/actualidad/sociedad/la-cadena-de-supermercados-francesa-que-esta-empezando-a-utilizar-robots-humanoides-en-sus-tiendas-f202612-n/" target="_blank">Diario AS</a>
+                    </p>
+
+                </article>
+            </section>
+
+            <section id="ciencia">
+
+                <article class="noticias">
+
+                    <h3>Ciencia</h3>
+
+                    <figure>
+                        <img src="imagenes/Vía Lactea.jpg" alt="Imagen de la Vía Láctea">
+                        <figcaption>Misión espacial Gaia</figcaption>
+                    </figure>
+
+                    <h2>Misión espacial Gaia revela nuevos descubrimientos en la Vía Láctea</h2>
+
+                    <p>Publicado el 2 de diciembre de 2026</p>
+
+                    <p>La Agencia Especial Europea ha presentado nuevos datos recopilados por la misión Gaia, También ofrecieron información sobre miles de posibles planetas y numerosos agujeros negros.</p>
+
+                    <button type="button" onclick="leerCiencia()">Leer más</button>
+
+                    <p id="noticiaCiencia" hidden>
+                        Según la investigación reúne observaciones de un aproximado de 2,800 millones de estrellas y otros objetos celeste.
+                        Gracias a estos datos permite a científicos conocer mejor la composición y la evolución de nuestra galaxia.
+                        <br><br>
+                    <strong>Fuente:</strong> <a href="https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond" target="_blank">Agencia Espacial Europea</a>
+                    </p>
+
+                    
+                </article>
+            </section>
+
+            <section id="medioambiente">
+
+                <article class="noticias">
+
+                    <h3>Medio Ambiente</h3>
+
+                    <figure>
+                        <img src="imagenes/El fenómeno El Niño.jpg" alt="Una imagen sobre el fenómeno El Niño">
+                        <figcaption>El fenómeno El Niño</figcaption>
+                    </figure>
+
+                    <h2>El fenómeno El Niño continuará hasta marzo de 2027</h2>
+
+                    <p>Publicado el 3 de diciembre de 2026</p>
+
+                    <p>La Organización Meteorológica Mundial informó que el fenómeno de El niño podría continuar al menos hasta marzo de 2027, provocando temperaturas superiores a las habituales.</p>
+
+                    <button type="button"onclick="leerMedioAmbiente()">Leer más</button>
+
+                    <p id="noticiaMedioAmbiente" hidden>
+                       Según los especialista, ellos pronostican que las temperaturas de la superficie del océano Pacífico ecuatorial podrían alcanzar valores de 3.6 °C por encima de lo normal. 
+                       Esta situación podría aumentar el riesgo de episodios de calor extremo en distintas regiones del mundo.
+                       <br><br>
+                    <strong>Fuente:</strong> <a href="https://wmo.int/es/news/media-centre/el-episodio-sin-precedentes-de-el-nino-continuara-al-menos-hasta-marzo-de-2027" target="_blank">Organización Meteorológica Mundial</a>
+                    </p>
+
+                </article>
+            </section>
+        </div>
+        
+        <aside>
+            <h2>Lo más leído</h2>
+
+            <ol>
+                <li><a href="#mundo">La ONU reunirá lideres mundiales para abordar la crisis del agua</a></li>
+                <li><a href="#economia">La economía mundial podría crecer un 3.3 % en 2027</a></li>
+                <li><a href="#tecnologia">Supermercados prueban robots humanoides</a></li>
+            </ol>
+
+            <div class="publicidad">
+                <h3>Publicidad</h3>
+                <p>¿Quieres anuciar tu negocio?</p>
+
+            </div>
+
+        </aside>
+
+        <section class="indicadores">
+            <h2>Indicadores económicos internacionales</h2>
+          
+            <table>
+                <thead>
+                    <tr>
+                        <th>Indicador</th>
+                        <th>2026</th>
+                        <th>2027</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Crecimiento mundial</td>
+                        <td>3.2%</td>
+                        <td>3.3%</td>
+                    </tr>
+
+                    <tr>
+                        <td>Estados Unidos</td>
+                        <td>2.5%</td>
+                        <td>2.4%</td>
+                    </tr>
+
+                    <tr>
+                        <td>China</td>
+                        <td>4.6%</td>
+                        <td>4.3%</td>
+                    </tr>
+
+                    <tr>
+                        <td>Zona euro (PIB)</td>
+                        <td>1.0%</td>
+                        <td>1.1%</td>
+                    </tr>
+
+                    <tr>
+                    <td>Inflación del G20</td>
+                    <td>3.9 %</td>
+                    <td>3.7 %</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <p><strong>Fuente:</strong> <a href="https://www.oecd.org/en/about/news/press-releases/2026/12/oecd-economic-outlook-growth-holds-but-buffers-are-wearing-thin.html" target="_blank">OCDE</a></p>
+        </section>
+    </main>
+
+    <footer>
+
+  <h2>El Diario Mundial</h2>
+
+  <p>La información no tiene fornteras.</p>
+
+  <p>Contacto: contacto@example.com</p>
+
+  <a href="#privacidad" onclick="privacidad(); return false;">Política de Privacidad</a>
+
+  <a href="#terminos" onclick="terminos(); return false;">Terminos de servicio</a>
+
+  <p>&copy; 2026 El Diario Mundial. Todos los derechos reservados.</p>
+    </footer>
+
+<script>
+
+ function buscarNoticias() {
+        let buscar = document.getElementById("Buscador").value.toLowerCase();
+        let noticias = document.querySelectorAll(".contenedor-noticias section");
+
+        for (let noticia of noticias) {
+            if (noticia.textContent.toLowerCase().includes(buscar)) {
+                noticia.hidden = false;
+            } else {
+                noticia.hidden = true;
+            }
+        }
+    }
+
+    function leerMundo() {
+        let noticia = document.getElementById("noticiaMundo");
+
+        if (noticia.hidden) {
+            noticia.hidden = false;
+        } else {
+            noticia.hidden = true;
+        }
+    }
+
+function leerPolitica() {
+    let noticia = document.getElementById("noticiaPolitica");
+
+    if (noticia.hidden) {
+        noticia.hidden = false;
+    } else {
+        noticia.hidden = true;
+    }
+}
+
+function leerEconomia() {
+    let noticia = document.getElementById("noticiaEconomia");
+
+    if (noticia.hidden) {
+        noticia.hidden = false;
+    } else {
+        noticia.hidden = true;
+    }
+}
+
+function leerTecnologia() {
+    let noticia = document.getElementById("noticiaTecnologia");
+
+    if (noticia.hidden) {
+        noticia.hidden = false;
+    } else {
+        noticia.hidden = true;
+    }
+}
+
+function leerCiencia() {
+    let noticia = document.getElementById("noticiaCiencia");
+
+    if (noticia.hidden) {
+        noticia.hidden = false;
+    } else {
+        noticia.hidden = true;
+    }
+}
+
+function leerMedioAmbiente() {
+    let noticia = document.getElementById("noticiaMedioAmbiente");
+
+    if (noticia.hidden) {
+        noticia.hidden = false;
+    } else {
+        noticia.hidden = true;
+    }
+}
+
+function privacidad() {
+    alert("Política de privacidad")
+}
+
+function terminos() {
+    alert("Términos de servicio")
+}
+</script>
+
+</body>
+</html>

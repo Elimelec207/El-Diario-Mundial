@@ -1,0 +1,286 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: #eaf2f8;
+    color: #1e1e1e;
+    margin: 0;
+    padding: 0;
+}
+
+header{
+    background-color: #1f3a5f;
+    color: #ffffff;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1{
+    font-size: 40px;
+    margin: 10px 0;
+}
+
+header p{
+    font-size: 16px;
+    margin: 10px 0;
+}
+
+header img{
+    width: 130px
+}
+
+nav {
+    background-color: #2E5B88;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+nav ul{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+nav a{
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover{
+    text-decoration: underline;
+}
+
+header input{
+   width: 300px;
+   max-width: 80%;
+   padding: 10px;
+   font-size: 16px;
+   border: 1px solid #ffffff;
+   border-radius: 5px; 
+}
+
+header button{
+background-color: #2e5b88;
+color: #ffffff;
+padding: 10px 20px;
+font-size: 16px;
+border: 1px solid #ffffff;
+border-radius: 5px;
+cursor: pointer;
+}
+
+header button:hover{
+    background-color: #24476b;
+}
+
+.ultima-hora{
+    background-color: #c62828;
+    color: #ffffff;
+    padding: 15px;
+    font-size: 16px;
+    text-align: center;
+}
+
+.ultima-hora strong{
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+main{
+    padding: 20px;
+}
+
+main h2{
+    color: #1f3a5f;
+}
+
+.contenedor-noticias{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+}
+
+.noticias{
+    background-color: #ffffff;
+    padding: 15px;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+}
+
+.noticias h2{
+    font-size: 18px;
+    color: #1f3a5f
+}
+
+.noticias h3{
+    color: #2e5b88;
+}
+
+.noticias p{
+    font-size: 16px;
+}
+
+.noticias figure{
+    margin: 0;
+}
+
+.noticias img{
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.noticias figcaption{
+    font-size: 14px;
+    color: #555555;
+    text-align: center;
+    margin-top: 5px;
+}
+
+.noticias button{
+    background-color: #2e5b88;
+    color: #ffffff;
+    padding: 10px 15px;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.noticias button:hover{
+    background-color: #1f3a5f;
+}
+
+aside{
+    background-color: #ffffff;
+    padding: 20px;
+    margin-top: 25px;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+}
+
+aside a{
+    color: #2e5b88;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+aside a:hover{
+    text-decoration: underline;
+}
+
+aside li{
+    margin-bottom: 10px;
+    padding-bottom: 10px;
+}
+
+.publicidad{
+    background-color: #eaf2f8;
+    padding: 20px;
+    margin-top: 20px;
+    border: 1px solid #2e5b88;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.publicidad h3{
+    color: #1f3a5f;
+}
+
+.publicidad p{
+    color: #1e1e1e;
+}
+
+.indicadores{
+    background-color: #ffffff;
+    padding: 20px;
+    margin-top: 25px;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th{
+    background-color: #2e5b88;
+    color:#ffffff;
+    padding: 12px;
+}
+
+td{
+    padding: 12px;
+    border: 1px solid #cccccc;
+    text-align: center;
+}
+
+tbody tr:nth-child(even){
+    background-color: #eaf2f8;
+}
+
+tbody tr:hover{
+    background-color: #d5e5f2
+}
+
+footer{
+    background-color: #1f3a5f;
+    color: #ffffff;
+    text-align: center;
+    padding: 12px;
+    margin-top: 20px;
+}
+
+footer h2{
+    font-size: 18px;
+    margin: 5px;
+}
+
+footer p{
+    font-size: 14px;
+    margin: 5px;
+}
+
+footer a{
+    color: #ffffff;
+    font-size: 14px;
+    margin: 10px;
+}
+
+@media (max-width: 900px){
+    .contenedor-noticias{
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 600px){
+    .contenedor-noticias{
+        grid-template-columns: 1fr;
+    }
+}
+
+header h1{
+    font-size: 28px;
+}
+
+main{
+    padding: 10px;
+}
+
+table{
+    font-size: 14px;
+}
+
+th, td{
+    padding: 8px;
+}
+
+.noticias a{
+    color: #2e5b88;
+    font-weight: bold;
+}
